@@ -1,10 +1,9 @@
-# Agent instructions
+# Rove ToNote Reader
 
-## Git
-- Never create a feature branch unless told to. Do all work directly on `main`.
-- Increment `APP_VERSION` in `version.js` on every push. Versions are plain integers (v1, v2, v3, ...).
-  The version is shown next to the app name so the user can confirm they are running the latest build,
-  and it names the service-worker cache so installed copies pick up new files.
+Read and follow the shared rules in [../../dotfiles/AGENTS.md](../../dotfiles/AGENTS.md) first (git, builds, version numbers, Android and web-app conventions). This file only has what is specific to this project.
+
+- The version is `APP_VERSION` in `version.js`, shown next to the app name. It also names the
+  service-worker cache, so installed copies pick up new files.
 
 ## Scope
 - The app is read-only. It must never write to Google Drive or to `.tonote` files, and it only asks
